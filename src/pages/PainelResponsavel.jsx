@@ -55,20 +55,13 @@ export default function PainelResponsavel() {
             <Logo />
           </Link>
           <div className="flex items-center gap-3">
-            <Link
-              to="/trilha"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white text-[#29183B] border-2 border-[#29183B] shadow-[2px_2px_0px_#29183B] text-xs sm:text-sm font-bold hover:bg-[#FAF8F5] transition-all"
-            >
-              <BookOpen className="w-4 h-4 text-[#1EBF9A]" />
-              <span className="hidden sm:inline">Ver Trilha do Aluno</span>
-            </Link>
             <button
               type="button"
               onClick={handleLogout}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#29183B] text-white text-xs sm:text-sm font-bold hover:bg-[#29183B]/90 transition-all cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#29183B] text-white text-xs sm:text-sm font-bold hover:bg-[#29183B]/90 transition-all cursor-pointer border-2 border-[#29183B] shadow-[2px_2px_0px_#29183B]"
             >
               <LogOut className="w-4 h-4" />
-              <span>Sair</span>
+              <span>Sair da Conta</span>
             </button>
           </div>
         </div>
@@ -161,14 +154,6 @@ export default function PainelResponsavel() {
                 </div>
               </div>
             </div>
-
-            <Link
-              to="/trilha"
-              className="mt-6 w-full py-3 px-4 rounded-xl bg-[#29183B] text-white text-xs sm:text-sm font-black text-center flex items-center justify-center gap-2 border-2 border-[#29183B] shadow-[3px_3px_0px_#29183B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all"
-            >
-              <span>Acessar Ambiente de Estudos</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
           </div>
 
           {/* Relatório de Desempenho Pedagógico */}

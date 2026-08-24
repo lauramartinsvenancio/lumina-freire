@@ -16,15 +16,19 @@ import Conquistas from './pages/Conquistas'
 import Configuracoes from './pages/Configuracoes'
 import PainelResponsavel from './pages/PainelResponsavel'
 
-function ProtectedRoute({ children }) {
-  const { user } = useApp()
+// Rota protegida exclusiva para Estudantes (Responsáveis não entram na trilha de estudos)
+function ProtectedStudentRoute({ children }) {
+  const { user, profile } = useApp()
   if (!user) return <Navigate to="/login" replace />
+  if (profile?.role === 'guardian') return <Navigate to="/responsavel" replace />
   return <Layout>{children}</Layout>
 }
 
+// Rota protegida exclusiva para Responsáveis (Área da Família)
 function ProtectedGuardianRoute({ children }) {
-  const { user } = useApp()
+  const { user, profile } = useApp()
   if (!user) return <Navigate to="/login" replace />
+  if (profile?.role === 'student') return <Navigate to="/trilha" replace />
   return children
 }
 
@@ -43,16 +47,16 @@ function AppRoutes() {
         <Route path="/register" element={user ? <Navigate to={defaultRedirect} replace /> : <Register />} />
         <Route path="/planos" element={<Planos />} />
 
-        {/* Guardian portal */}
+        {/* Guardian portal (Exclusivo para Responsáveis) */}
         <Route path="/responsavel" element={<ProtectedGuardianRoute><PainelResponsavel /></ProtectedGuardianRoute>} />
 
-        {/* Student & Learning routes */}
-        <Route path="/trilha" element={<ProtectedRoute><Trilha /></ProtectedRoute>} />
-        <Route path="/licao/:id" element={<ProtectedRoute><Licao /></ProtectedRoute>} />
-        <Route path="/biblioteca" element={<ProtectedRoute><Biblioteca /></ProtectedRoute>} />
-        <Route path="/ranking" element={<ProtectedRoute><Ranking /></ProtectedRoute>} />
-        <Route path="/conquistas" element={<ProtectedRoute><Conquistas /></ProtectedRoute>} />
-        <Route path="/configuracoes" element={<ProtectedRoute><Configuracoes /></ProtectedRoute>} />
+        {/* Student & Learning routes (Exclusivo para Alunos) */}
+        <Route path="/trilha" element={<ProtectedStudentRoute><Trilha /></ProtectedStudentRoute>} />
+        <Route path="/licao/:id" element={<ProtectedStudentRoute><Licao /></ProtectedStudentRoute>} />
+        <Route path="/biblioteca" element={<ProtectedStudentRoute><Biblioteca /></ProtectedStudentRoute>} />
+        <Route path="/ranking" element={<ProtectedStudentRoute><Ranking /></ProtectedStudentRoute>} />
+        <Route path="/conquistas" element={<ProtectedStudentRoute><Conquistas /></ProtectedStudentRoute>} />
+        <Route path="/configuracoes" element={<ProtectedStudentRoute><Configuracoes /></ProtectedStudentRoute>} />
 
         {/* Fallback */}
         <Route path="*" element={<Navigate to="/" replace />} />

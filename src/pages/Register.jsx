@@ -149,6 +149,17 @@ export default function Register() {
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#29183B] flex flex-col items-center justify-center px-4 sm:px-6 py-8 sm:py-12 font-sans selection:bg-[#1EBF9A]/30">
       <div className="w-full max-w-md sm:max-w-xl">
+        {/* Barra Superior: Voltar para o Início */}
+        <div className="mb-4 flex items-center justify-between">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border-2 border-[#29183B] text-xs font-black text-[#29183B] hover:bg-[#29183B] hover:text-white shadow-[2px_2px_0px_#29183B] transition-all cursor-pointer"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            <span>Voltar para o início</span>
+          </Link>
+        </div>
+
         {/* Header com Logo */}
         <div className="mb-6 flex flex-col items-center text-center">
           <Logo />
