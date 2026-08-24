@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-family-sans: 'DM Sans', 'Inter', sans-serif;
+  --font-family-heading: 'DM Sans', 'Inter', sans-serif;
+
+  /* Primary purple */
+  --color-primary: #3D2B72;
+  --color-primary-dark: #2D1B5E;
+  --color-primary-light: #F0EEF8;
+  --color-primary-foreground: #ffffff;
+
+  /* Teal accent */
+  --color-teal: #1EBF9A;
+  --color-teal-light: #E8F9F5;
+
+  /* Neutrals */
+  --color-cream: #F5F4EF;
+  --color-cream-dark: #EEECEA;
+  --color-white: #ffffff;
+  --color-foreground: #1A1025;
+  --color-muted: #7A7A8C;
+  --color-border: #E2E0EC;
+  
+  /* Card */
+  --color-card: #ffffff;
+  --color-card-foreground: #1A1025;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background-color: var(--color-cream);
+  color: var(--color-foreground);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Modo Tela Cheia em Paisagem (Mobile & Desktop) */
+.video-fullscreen-landscape {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  background-color: #000000 !important;
+  z-index: 99999 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  overflow: hidden !important;
+}
+
+/* Quando estiver no celular em orientação vertical (retrato), rotaciona 90 graus para tela cheia widescreen paisagem */
+@media (orientation: portrait) and (max-width: 768px) {
+  .video-fullscreen-landscape {
+    top: 0 !important;
+    left: 100vw !important;
+    width: 100vh !important;
+    height: 100vw !important;
+    transform: rotate(90deg) !important;
+    transform-origin: top left !important;
+  }
+}
+
