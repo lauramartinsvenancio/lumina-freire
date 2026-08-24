@@ -557,58 +557,47 @@ export default function Landing() {
       {/* CTA Final */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 pb-16 sm:pb-20">
         <div className="bg-[#29183B] text-white rounded-3xl border-3 border-[#29183B] p-7 sm:p-14 shadow-[8px_8px_0px_#1EBF9A] relative overflow-hidden">
-          <div className="grid lg:grid-cols-5 gap-8 items-center relative z-10">
-            <div className="lg:col-span-3 text-left">
-              <div className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-1.5 rounded-full border border-white/20 text-xs font-black text-[#1EBF9A] uppercase tracking-wider mb-4">
-                <Zap className="w-4 h-4 text-[#1EBF9A]" />
-                Comece em menos de 1 minuto
-              </div>
-              <h2 className="text-2xl sm:text-5xl font-black text-white tracking-tight leading-tight mb-4">
-                Sua jornada de aprendizado começa agora.
-              </h2>
-              <p className="text-sm sm:text-lg text-white/80 leading-relaxed font-medium mb-6">
-                Descubra seus pontos fortes, conquiste medalhas e avance nos seus estudos no seu próprio ritmo.
-              </p>
+          <div className="max-w-2xl text-left relative z-10">
+            <div className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-1.5 rounded-full border border-white/20 text-xs font-black text-[#1EBF9A] uppercase tracking-wider mb-4">
+              <Zap className="w-4 h-4 text-[#1EBF9A]" />
+              Comece em menos de 1 minuto
+            </div>
+            <h2 className="text-2xl sm:text-5xl font-black text-white tracking-tight leading-tight mb-4">
+              Sua jornada de aprendizado começa agora.
+            </h2>
+            <p className="text-sm sm:text-lg text-white/80 leading-relaxed font-medium mb-6">
+              Descubra seus pontos fortes, conquiste medalhas e avance nos seus estudos no seu próprio ritmo.
+            </p>
 
-              <div className="space-y-2.5 mb-8">
-                <div className="flex items-center gap-2.5 text-xs sm:text-sm text-white/90 font-bold">
-                  <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#1EBF9A] flex-shrink-0" />
-                  <span>Acesso facilitado via Gov.br ou assinatura direta</span>
-                </div>
-                <div className="flex items-center gap-2.5 text-xs sm:text-sm text-white/90 font-bold">
-                  <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#1EBF9A] flex-shrink-0" />
-                  <span>Videoaulas e resumos em PDF para download</span>
-                </div>
-                <div className="flex items-center gap-2.5 text-xs sm:text-sm text-white/90 font-bold">
-                  <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#1EBF9A] flex-shrink-0" />
-                  <span>Conteúdo do 6º ao 9º Ano do Fundamental II</span>
-                </div>
+            <div className="space-y-2.5 mb-8">
+              <div className="flex items-center gap-2.5 text-xs sm:text-sm text-white/90 font-bold">
+                <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#1EBF9A] flex-shrink-0" />
+                <span>Acesso facilitado via Gov.br ou assinatura direta</span>
               </div>
-
-              <div className="flex flex-col sm:flex-row gap-3.5">
-                <Link
-                  to="/register"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1EBF9A] text-[#29183B] font-black text-base sm:text-lg rounded-2xl border-2 border-[#1EBF9A] shadow-[4px_4px_0px_#FAF8F5] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all"
-                >
-                  Criar minha conta
-                  <ArrowRight className="w-5 h-5" />
-                </Link>
-                <a
-                  href="#planos"
-                  className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 bg-white/10 text-white font-bold text-base rounded-2xl border border-white/30 hover:bg-white/20 transition-all"
-                >
-                  Ver planos
-                </a>
+              <div className="flex items-center gap-2.5 text-xs sm:text-sm text-white/90 font-bold">
+                <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#1EBF9A] flex-shrink-0" />
+                <span>Videoaulas e resumos em PDF para download</span>
+              </div>
+              <div className="flex items-center gap-2.5 text-xs sm:text-sm text-white/90 font-bold">
+                <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#1EBF9A] flex-shrink-0" />
+                <span>Conteúdo do 6º ao 9º Ano do Fundamental II</span>
               </div>
             </div>
 
-            {/* Logo Circular no CTA */}
-            <div className="lg:col-span-2 flex flex-col items-center justify-center">
-              <img
-                src="/logo.png"
-                alt="Lumina"
-                className="w-28 h-28 sm:w-44 sm:h-44 rounded-full border-4 border-white shadow-[6px_6px_0px_#1EBF9A] object-cover"
-              />
+            <div className="flex flex-col sm:flex-row gap-3.5">
+              <Link
+                to="/register"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1EBF9A] text-[#29183B] font-black text-base sm:text-lg rounded-2xl border-2 border-[#1EBF9A] shadow-[4px_4px_0px_#FAF8F5] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all"
+              >
+                Criar minha conta
+                <ArrowRight className="w-5 h-5" />
+              </Link>
+              <a
+                href="#planos"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 bg-white/10 text-white font-bold text-base rounded-2xl border border-white/30 hover:bg-white/20 transition-all"
+              >
+                Ver planos
+              </a>
             </div>
           </div>
         </div>
