@@ -171,26 +171,13 @@ export default function Landing() {
 
       {/* Hero Section */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-16 text-center">
-        {/* Mascote Hero em Vetor Ultra-Nítido */}
-        <div className="flex justify-center mb-5 sm:mb-6">
+        {/* Mascote Hero */}
+        <div className="flex justify-center mb-6 sm:mb-8">
           <img
-            src="/logo.svg"
-            onError={(e) => {
-              e.currentTarget.onerror = null
-              e.currentTarget.src = '/logo.png'
-            }}
+            src="/logo.png"
             alt="Lumina"
-            className="w-24 h-24 sm:w-36 sm:h-36 rounded-full border-3 sm:border-4 border-[#29183B] shadow-[5px_5px_0px_#1EBF9A] object-contain hover:scale-105 transition-transform duration-200"
+            className="w-24 h-24 sm:w-36 sm:h-36 rounded-full border-3 sm:border-4 border-[#29183B] shadow-[5px_5px_0px_#1EBF9A] object-cover hover:scale-105 transition-transform duration-200"
           />
-        </div>
-
-        {/* Citação Inspiradora de Paulo Freire */}
-        <div className="inline-flex items-center gap-2 bg-white border-2 border-[#29183B] px-4 py-2 rounded-2xl shadow-[3px_3px_0px_#1EBF9A] mb-6 max-w-xl mx-auto">
-          <Sparkles className="w-4 h-4 text-[#1EBF9A] flex-shrink-0" />
-          <p className="text-xs sm:text-sm font-bold text-[#29183B] italic">
-            &ldquo;A educação não transforma o mundo. A educação muda as pessoas. Pessoas transformam o mundo.&rdquo;
-            <span className="not-italic font-black text-[#1EBF9A] ml-1.5">— Paulo Freire</span>
-          </p>
         </div>
 
         {/* Título Principal */}
@@ -618,13 +605,9 @@ export default function Landing() {
             {/* Logo Circular no CTA */}
             <div className="lg:col-span-2 flex flex-col items-center justify-center">
               <img
-                src="/logo.svg"
-                onError={(e) => {
-                  e.currentTarget.onerror = null
-                  e.currentTarget.src = '/logo.png'
-                }}
+                src="/logo.png"
                 alt="Lumina"
-                className="w-28 h-28 sm:w-44 sm:h-44 rounded-full border-4 border-white shadow-[6px_6px_0px_#1EBF9A] object-contain"
+                className="w-28 h-28 sm:w-44 sm:h-44 rounded-full border-4 border-white shadow-[6px_6px_0px_#1EBF9A] object-cover"
               />
             </div>
           </div>
