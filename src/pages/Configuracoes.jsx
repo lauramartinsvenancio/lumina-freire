@@ -25,6 +25,7 @@ export default function Configuracoes() {
   const { profile, setProfile, user, logout } = useApp()
   const [form, setForm] = useState({
     full_name: profile?.full_name || '',
+    guardian_email: profile?.guardian_email || '',
     school_name: profile?.school_name || '',
     grade_level: profile?.grade_level || '8ano',
     city: profile?.city || '',
@@ -167,6 +168,23 @@ export default function Configuracoes() {
                   value={form.full_name}
                   onChange={handleChange('full_name')}
                   placeholder="Seu nome completo"
+                  className="w-full pl-11 pr-4 py-3.5 rounded-2xl border-2 border-[#29183B] bg-[#FAF8F5] text-xs sm:text-sm font-semibold text-[#29183B] focus:outline-none focus:ring-2 focus:ring-[#1EBF9A] transition-all"
+                />
+              </div>
+            </div>
+
+            {/* E-mail do Responsável */}
+            <div>
+              <label className="text-xs font-black text-[#29183B] uppercase tracking-wider block mb-2">
+                E-mail do Responsável (Pai, Mãe ou Tutor)
+              </label>
+              <div className="relative">
+                <ShieldCheck className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#1EBF9A]" />
+                <input
+                  type="email"
+                  value={form.guardian_email}
+                  onChange={handleChange('guardian_email')}
+                  placeholder="responsavel@email.com"
                   className="w-full pl-11 pr-4 py-3.5 rounded-2xl border-2 border-[#29183B] bg-[#FAF8F5] text-xs sm:text-sm font-semibold text-[#29183B] focus:outline-none focus:ring-2 focus:ring-[#1EBF9A] transition-all"
                 />
               </div>

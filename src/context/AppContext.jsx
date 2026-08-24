@@ -16,7 +16,27 @@ export function AppProvider({ children }) {
     const savedAchievements = localStorage.getItem('lumina_achievements')
 
     if (savedUser) setUser(JSON.parse(savedUser))
-    if (savedProfile) setProfile(JSON.parse(savedProfile))
+    if (savedProfile) {
+      setProfile(JSON.parse(savedProfile))
+    } else {
+      // Default initial mock profile
+      const initial = {
+        id: 'profile-1',
+        full_name: 'Laura Martins',
+        email: 'laura@escola.gov.br',
+        guardian_email: 'responsavel.laura@email.com',
+        role: 'student',
+        total_points: 300,
+        current_league: 'prata',
+        grade_level: '8ano',
+        school_name: 'ETEC José Miguel Soares',
+        city: 'São Paulo',
+        state: 'SP',
+        access_type: 'gov',
+      }
+      setProfile(initial)
+      localStorage.setItem('lumina_profile', JSON.stringify(initial))
+    }
     if (savedCompleted) setCompletedLessons(JSON.parse(savedCompleted))
     if (savedAchievements) setUnlockedAchievements(JSON.parse(savedAchievements))
   }, [])
