@@ -208,77 +208,172 @@ export default function Landing() {
           </a>
         </div>
 
-        {/* Preview da Experiência (Simulação Visual da Trilha Real) */}
-        <div className="bg-white rounded-3xl border-3 border-[#29183B] p-5 sm:p-8 shadow-[6px_6px_0px_#29183B] text-left max-w-4xl mx-auto">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 mb-5 border-b-2 border-[#29183B]/10">
+        {/* Preview da Experiência Real da Trilha de Estudos */}
+        <div className="bg-[#FAF8F5] rounded-3xl border-3 border-[#29183B] p-4 sm:p-7 shadow-[6px_6px_0px_#29183B] text-left max-w-4xl mx-auto space-y-4 sm:space-y-6">
+          {/* Header da Trilha Real */}
+          <div className="flex items-center justify-between">
             <div>
-              <span className="text-[11px] sm:text-xs font-black text-[#1EBF9A] uppercase tracking-wider">
-                Exemplo de Trilha Ativa
+              <span className="text-[10px] sm:text-xs font-black text-[#1EBF9A] uppercase tracking-[0.15em] block">
+                Olá, Laura
               </span>
-              <h2 className="text-lg sm:text-2xl font-black text-[#29183B]">
-                8º Ano · Matemática & Português
+              <h2 className="text-xl sm:text-3xl font-black text-[#29183B] tracking-tight">
+                Sua Trilha de Estudos
               </h2>
             </div>
-            <div className="flex items-center gap-2.5 self-start sm:self-auto">
-              <div className="flex items-center gap-1.5 bg-[#FAF8F5] border-2 border-[#29183B] px-3 py-1 rounded-xl font-black text-xs sm:text-sm">
-                <Flame className="w-4 h-4 text-orange-500" />
-                <span>3 dias seguidos</span>
+            <div className="flex items-center gap-2">
+              <span className="text-[10px] sm:text-xs font-black px-3 py-1 rounded-full bg-[#E8F9F5] text-[#1EBF9A] border border-[#1EBF9A]/30">
+                Fundamental II · 8º Ano
+              </span>
+            </div>
+          </div>
+
+          {/* Painel de Estatísticas da Trilha */}
+          <div className="bg-[#29183B] text-white rounded-2xl sm:rounded-3xl border-3 border-[#29183B] p-4 sm:p-5 shadow-[4px_4px_0px_#1EBF9A]">
+            <div className="grid grid-cols-3 gap-2 sm:gap-4 divide-x divide-white/10">
+              <div className="pr-2 sm:pr-3">
+                <div className="flex items-center gap-1 text-white/70 text-[10px] sm:text-xs font-bold mb-0.5">
+                  <Flame className="w-3.5 h-3.5 text-[#1EBF9A]" />
+                  <span>Pontos XP</span>
+                </div>
+                <div className="flex items-baseline gap-1">
+                  <span className="text-base sm:text-2xl font-black text-white">300</span>
+                  <span className="text-[10px] font-bold text-[#1EBF9A]">XP</span>
+                </div>
               </div>
-              <div className="flex items-center gap-1.5 bg-[#E8F9F5] border-2 border-[#1EBF9A] text-[#1EBF9A] px-3 py-1 rounded-xl font-black text-xs sm:text-sm">
-                <Trophy className="w-4 h-4" />
-                <span>Liga Prata</span>
+
+              <div className="px-2 sm:px-3">
+                <div className="flex items-center gap-1 text-white/70 text-[10px] sm:text-xs font-bold mb-0.5">
+                  <Trophy className="w-3.5 h-3.5 text-[#1EBF9A]" />
+                  <span>Divisão</span>
+                </div>
+                <span className="text-xs sm:text-xl font-black text-white block truncate">
+                  Liga Prata
+                </span>
+              </div>
+
+              <div className="pl-2 sm:pl-3">
+                <div className="flex items-center gap-1 text-white/70 text-[10px] sm:text-xs font-bold mb-0.5">
+                  <Zap className="w-3.5 h-3.5 text-[#1EBF9A]" />
+                  <span>Português</span>
+                </div>
+                <div className="flex items-baseline gap-1">
+                  <span className="text-base sm:text-2xl font-black text-white">50%</span>
+                  <span className="text-[10px] font-bold text-white/60">(2/4)</span>
+                </div>
               </div>
             </div>
           </div>
 
-          {/* Grid de Lições Exemplo */}
-          <div className="grid sm:grid-cols-3 gap-3.5">
-            <div className="bg-[#FAF8F5] rounded-2xl border-2 border-[#29183B] p-4 flex flex-col justify-between shadow-[2px_2px_0px_#29183B]">
-              <div>
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-black text-[#1EBF9A] uppercase">Português</span>
-                  <span className="text-[11px] font-bold bg-white border border-[#29183B]/20 px-2 py-0.5 rounded-md text-[#29183B]">Concluído</span>
+          {/* Seletor de Disciplinas (Tabs Reais) */}
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
+            <div className="p-3 sm:p-4 rounded-2xl border-3 border-[#29183B] bg-[#29183B] text-white shadow-[3px_3px_0px_#1EBF9A] flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
+                  <BookOpen className="w-4 h-4 text-[#1EBF9A]" />
                 </div>
-                <h3 className="font-extrabold text-[#29183B] text-sm sm:text-base mb-1">Interpretação Textual</h3>
-                <p className="text-xs text-[#554C62]">Identificação de ideias centrais e contexto.</p>
+                <div className="min-w-0">
+                  <h3 className="font-black text-xs sm:text-base truncate">Português</h3>
+                  <p className="text-[10px] text-white/70 truncate hidden sm:block">Leitura e gramática</p>
+                </div>
               </div>
-              <div className="mt-4 pt-3 border-t border-[#29183B]/10 flex items-center justify-between text-xs font-bold text-[#1EBF9A]">
-                <span className="flex items-center gap-1">
-                  <CheckCircle2 className="w-4 h-4" /> 100% Acertos
+              <span className="text-[10px] font-black px-2 py-0.5 rounded bg-[#1EBF9A] text-[#29183B]">
+                2/4
+              </span>
+            </div>
+
+            <div className="p-3 sm:p-4 rounded-2xl border-2 sm:border-3 border-[#29183B] bg-white text-[#29183B] shadow-[2px_2px_0px_#29183B] flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <div className="w-8 h-8 rounded-xl bg-[#FAF8F5] border border-[#29183B]/20 flex items-center justify-center flex-shrink-0">
+                  <Brain className="w-4 h-4 text-[#29183B]" />
+                </div>
+                <div className="min-w-0">
+                  <h3 className="font-black text-xs sm:text-base truncate">Matemática</h3>
+                  <p className="text-[10px] text-[#7A7286] truncate hidden sm:block">Frações e álgebra</p>
+                </div>
+              </div>
+              <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-[#FAF8F5] text-[#7A7286] border border-[#29183B]/20">
+                1/4
+              </span>
+            </div>
+          </div>
+
+          {/* Card da Sessão 1 da Trilha Real */}
+          <div className="bg-white rounded-2xl sm:rounded-3xl border-3 border-[#29183B] p-4 sm:p-6 shadow-[4px_4px_0px_#29183B]">
+            {/* Header da Sessão */}
+            <div className="flex items-center justify-between pb-3 mb-4 border-b-2 border-[#29183B]/10">
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-[#E8F9F5] border-2 border-[#1EBF9A] text-[#1EBF9A] font-black flex items-center justify-center text-xs sm:text-sm shadow-[1px_1px_0px_#1EBF9A]">
+                  1
+                </div>
+                <div>
+                  <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-[#1EBF9A] block">
+                    Sessão 1
+                  </span>
+                  <h3 className="font-black text-sm sm:text-lg text-[#29183B]">
+                    Leitura e Compreensão
+                  </h3>
+                </div>
+              </div>
+              <div className="text-right">
+                <span className="text-[11px] font-bold text-[#554C62]">
+                  1 de 2 concluídas
                 </span>
-                <span>+50 pts</span>
+                <div className="w-20 sm:w-28 h-1.5 bg-[#FAF8F5] border border-[#29183B]/20 rounded-full overflow-hidden mt-1">
+                  <div className="h-full bg-[#1EBF9A] rounded-full w-1/2" />
+                </div>
               </div>
             </div>
 
-            <div className="bg-[#29183B] text-white rounded-2xl border-2 border-[#29183B] p-4 flex flex-col justify-between shadow-[4px_4px_0px_#1EBF9A]">
-              <div>
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-black text-[#1EBF9A] uppercase">Matemática</span>
-                  <span className="text-[11px] font-bold bg-[#1EBF9A] text-[#29183B] px-2 py-0.5 rounded-md">Em andamento</span>
+            {/* Lista Real de Lições da Sessão */}
+            <div className="space-y-2.5">
+              {/* Lição 1: Concluída */}
+              <div className="flex items-center justify-between gap-3 p-3.5 rounded-xl border-2 border-[#1EBF9A] bg-[#E8F9F5] shadow-[2px_2px_0px_#1EBF9A]">
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-8 h-8 rounded-xl bg-white border border-[#1EBF9A] text-[#1EBF9A] flex items-center justify-center flex-shrink-0">
+                    <CheckCircle2 className="w-4 h-4 text-[#1EBF9A]" />
+                  </div>
+                  <div className="min-w-0">
+                    <h4 className="font-extrabold text-xs sm:text-sm text-[#29183B] truncate">
+                      Interpretação de Textos
+                    </h4>
+                    <p className="text-[10px] text-[#554C62] font-semibold truncate">
+                      Leitura e compreensão · 6º Ano · Prof. Noslen
+                    </p>
+                  </div>
                 </div>
-                <h3 className="font-extrabold text-white text-sm sm:text-base mb-1">Frações & Operações</h3>
-                <p className="text-xs text-white/70">Soma e subtração com diferentes denominadores.</p>
+                <div className="flex items-center gap-2 flex-shrink-0">
+                  <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-white text-[#1EBF9A] border border-[#1EBF9A]/30">
+                    +50 XP
+                  </span>
+                  <span className="text-xs font-black text-[#1EBF9A] hidden sm:inline">
+                    Concluído
+                  </span>
+                </div>
               </div>
-              <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs font-bold">
-                <span className="flex items-center gap-1 text-[#1EBF9A]">
-                  <PlayCircle className="w-4 h-4" /> 1 videoaula restante
-                </span>
-                <span className="text-[#1EBF9A]">+70 pts</span>
-              </div>
-            </div>
 
-            <div className="bg-[#FAF8F5] rounded-2xl border-2 border-[#29183B]/30 border-dashed p-4 flex flex-col justify-between opacity-85">
-              <div>
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-black text-[#7A7286] uppercase">Próximo Passo</span>
-                  <span className="text-[11px] font-bold bg-white border border-[#29183B]/20 px-2 py-0.5 rounded-md text-[#7A7286]">Bloqueado</span>
+              {/* Lição 2: Em Andamento */}
+              <div className="flex items-center justify-between gap-3 p-3.5 rounded-xl border-2 border-[#29183B] bg-[#FAF8F5] shadow-[2px_2px_0px_#29183B]">
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-8 h-8 rounded-xl bg-[#29183B] text-[#1EBF9A] flex items-center justify-center flex-shrink-0">
+                    <PlayCircle className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <h4 className="font-extrabold text-xs sm:text-sm text-[#29183B] truncate">
+                      Tipos e Gêneros Textuais
+                    </h4>
+                    <p className="text-[10px] text-[#7A7286] font-semibold truncate">
+                      Gêneros textuais · 7º Ano · Prof.ª Francinete
+                    </p>
+                  </div>
                 </div>
-                <h3 className="font-extrabold text-[#29183B] text-sm sm:text-base mb-1">Equações do 1º Grau</h3>
-                <p className="text-xs text-[#554C62]">Álgebra simplificada com exercícios práticos.</p>
-              </div>
-              <div className="mt-4 pt-3 border-t border-[#29183B]/10 flex items-center justify-between text-xs font-bold text-[#7A7286]">
-                <span>Desbloqueia na fase 2</span>
-                <span>+70 pts</span>
+                <div className="flex items-center gap-2 flex-shrink-0">
+                  <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-[#29183B] text-white">
+                    +40 XP
+                  </span>
+                  <span className="text-xs font-black text-[#29183B] hidden sm:inline">
+                    Iniciar Lição
+                  </span>
+                </div>
               </div>
             </div>
           </div>
