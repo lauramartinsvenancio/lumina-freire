@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#140920" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Círculo de Fundo Roxo Lumina Freire -->
+  <circle cx="256" cy="256" r="240" fill="#4B2C6D" stroke="#29183B" stroke-width="16" />
+  
+  <!-- Brilho Interno Suave -->
+  <circle cx="256" cy="256" r="228" fill="none" stroke="#683F96" stroke-width="6" opacity="0.6" />
+
+  <!-- Grupo do Mascote Axolote Lumina -->
+  <g transform="translate(0, 5)">
+    <!-- Brânquias Esquerdas (Asinhas) -->
+    <!-- Brânquia Superior Esquerda -->
+    <path d="M 175 140 C 130 110, 80 140, 95 185 C 105 210, 140 205, 175 190 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Brânquia Média Esquerda -->
+    <path d="M 160 195 C 105 190, 70 230, 90 265 C 105 285, 135 275, 165 250 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Brânquia Inferior Esquerda -->
+    <path d="M 165 260 C 115 275, 95 320, 125 345 C 145 355, 175 330, 185 295 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Brânquias Direitas -->
+    <!-- Brânquia Superior Direita -->
+    <path d="M 337 140 C 382 110, 432 140, 417 185 C 407 210, 372 205, 337 190 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Brânquia Média Direita -->
+    <path d="M 352 195 C 407 190, 442 230, 422 265 C 407 285, 377 275, 347 250 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Brânquia Inferior Direita -->
+    <path d="M 347 260 C 397 275, 417 320, 387 345 C 367 355, 337 330, 327 295 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Cauda Nadando -->
+    <path d="M 230 310 C 210 370, 270 410, 335 390 C 375 375, 360 340, 290 325 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Nadadeira da Cauda (Curva de Movimento) -->
+    <path d="M 270 335 C 315 355, 345 380, 330 388" fill="none" stroke="#29183B" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Cabeça e Corpo Principal (Forma Fofa Redonda) -->
+    <ellipse cx="256" cy="235" rx="108" ry="92" fill="#FFFFFF" stroke="#29183B" stroke-width="12" />
+
+    <!-- Olhinhos Brilhantes e Expressivos -->
+    <!-- Olho Esquerdo -->
+    <circle cx="215" cy="225" r="13" fill="#29183B"/>
+    <circle cx="212" cy="221" r="4.5" fill="#FFFFFF"/>
+    <!-- Olho Direito -->
+    <circle cx="297" cy="225" r="13" fill="#29183B"/>
+    <circle cx="294" cy="221" r="4.5" fill="#FFFFFF"/>
+
+    <!-- Bochechas Rosadas Fofas -->
+    <ellipse cx="192" cy="245" rx="11" ry="6" fill="#1EBF9A" opacity="0.4"/>
+    <ellipse cx="320" cy="245" rx="11" ry="6" fill="#1EBF9A" opacity="0.4"/>
+
+    <!-- Boquinha Feliz Sorridente -->
+    <path d="M 242 248 Q 256 262 270 248" fill="none" stroke="#29183B" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Pata Dianteira Esquerda -->
+    <path d="M 205 300 C 190 330, 215 345, 230 325 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Pata Dianteira Direita -->
+    <path d="M 307 300 C 322 330, 297 345, 282 325 Z" fill="#FFFFFF" stroke="#29183B" stroke-width="9" stroke-linejoin="round"/>
+
+    <!-- Chapéu de Formatura / Capelo de Graduação (Representando a Educação e Sabedoria) -->
+    <g transform="translate(325, 115) rotate(22)">
+      <!-- Base do Chapéu (Cúpula) -->
+      <path d="M -16 18 Q 0 28 16 18 L 16 28 Q 0 38 -16 28 Z" fill="#29183B" stroke="#29183B" stroke-width="4"/>
+      <!-- Losango Superior do Capelo -->
+      <polygon points="0,-16 42,4 0,24 -42,4" fill="#29183B" stroke="#FAF8F5" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Botão Central -->
+      <circle cx="0" cy="4" r="5" fill="#1EBF9A"/>
+      <!-- Fita e Pingente (Tassel Verde Teal) -->
+      <path d="M 0 4 Q 24 8 28 28" fill="none" stroke="#1EBF9A" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="28" cy="30" rx="3.5" ry="5.5" fill="#1EBF9A"/>
+    </g>
+  </g>
+</svg>
