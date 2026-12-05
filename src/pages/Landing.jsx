@@ -41,7 +41,7 @@ const carouselSteps = [
 const plans = [
   {
     id: 'anual',
-    title: 'Plano Anual Lumina',
+    title: 'Plano Mensal Lumina',
     badge: 'Mais Popular',
     badgeStyle: 'bg-amber-400 text-[#29183B] border-[#29183B] font-black',
     price: 'R$ 39,90',
