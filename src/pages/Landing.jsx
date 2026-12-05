@@ -40,68 +40,24 @@ const carouselSteps = [
 
 const plans = [
   {
-    id: 'gov',
-    title: 'Acesso Gov.br',
-    badge: 'Rede Pública',
-    badgeStyle: 'bg-[#E8F9F5] text-[#1EBF9A] border-[#1EBF9A]',
-    price: 'Gratuito',
-    period: '/ para sempre',
-    description: 'Acesso 100% gratuito para estudantes da rede pública através da autenticação oficial Gov.br.',
-    features: [
-      'Todas as aulas de Português e Matemática',
-      'Fundamental II (6º, 7º, 8º e 9º Anos)',
-      'Quizzes interativos com gabarito comentado',
-      'Sistema de XP, Ligas e Pódio semanal',
-      'Download de resumos e apostilas em PDF',
-      'Conquistas e medalhas colecionáveis',
-    ],
-    ctaText: 'Entrar com Gov.br',
-    ctaLink: '/register?access=gov',
-    cardStyle: 'bg-white border-[#29183B] shadow-[5px_5px_0px_#29183B]',
-    btnStyle: 'bg-white text-[#29183B] border-2 border-[#29183B] shadow-[3px_3px_0px_#29183B] hover:bg-[#FAF8F5]',
-  },
-  {
     id: 'anual',
     title: 'Plano Anual Lumina',
-    badge: 'Mais Popular · Economize 33%',
+    badge: 'Mais Popular',
     badgeStyle: 'bg-amber-400 text-[#29183B] border-[#29183B] font-black',
-    price: 'R$ 19,90',
-    period: '/ mês (anual)',
+    price: 'R$ 39,90',
+    period: '/ mês',
     description: 'O plano mais completo para acelerar o aprendizado escolar sem nenhuma burocracia.',
     popular: true,
     features: [
-      'Tudo do plano gratuito liberado',
-      'Acesso direto sem necessidade de Gov.br',
-      'Economia de 33% em relação ao mensal',
       'Relatórios detalhados de evolução escolar',
       'Acesso antecipado a novos conteúdos',
       'Certificado de conclusão de ciclo',
     ],
-    ctaText: 'Assinar Plano Anual',
+    ctaText: 'Assinar Plano Mensal',
     ctaLink: '/register?access=subscription',
     cardStyle: 'bg-[#29183B] text-white border-[#29183B] shadow-[6px_6px_0px_#1EBF9A]',
     btnStyle: 'bg-[#1EBF9A] text-[#29183B] font-black border-2 border-[#1EBF9A] shadow-[4px_4px_0px_#FAF8F5] hover:bg-[#18A685]',
-  },
-  {
-    id: 'mensal',
-    title: 'Plano Mensal',
-    badge: 'Flexível',
-    badgeStyle: 'bg-[#FAF8F5] text-[#29183B] border-[#29183B]',
-    price: 'R$ 29,90',
-    period: '/ mês',
-    description: 'Assinatura flexível mês a mês com cancelamento a qualquer momento sem fidelidade.',
-    features: [
-      'Acesso completo a todas as disciplinas',
-      'Trilha adaptativa de estudos',
-      'Quizzes ilimitados e sistema de XP',
-      'Material de apoio para download',
-      'Cancele quando quiser',
-    ],
-    ctaText: 'Assinar Mensal',
-    ctaLink: '/register?access=subscription',
-    cardStyle: 'bg-white border-[#29183B] shadow-[5px_5px_0px_#29183B]',
-    btnStyle: 'bg-[#29183B] text-white border-2 border-[#29183B] shadow-[3px_3px_0px_#29183B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none',
-  },
+  }
 ]
 
 export default function Landing() {
@@ -490,11 +446,11 @@ export default function Landing() {
         </div>
 
         {/* Grid de Planos */}
-        <div className="grid md:grid-cols-3 gap-6 sm:gap-8 items-stretch">
+        <div className="grid md:grid-cols-[500px] gap-6 sm:gap-8 items-streetch">
           {plans.map((p) => (
             <div
               key={p.id}
-              className={`rounded-3xl border-3 p-6 sm:p-8 flex flex-col justify-between relative transition-all ${p.cardStyle}`}
+              className={`rounded-3xl border-3 p-6 sm:p-8 flex flex-col justify-between relative transition-all justify-self-center col-span-2 ${p.cardStyle}`}
             >
               {p.popular && (
                 <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-amber-400 text-[#29183B] text-[11px] font-black px-4 py-1 rounded-full border-2 border-[#29183B] uppercase tracking-wider shadow-sm">

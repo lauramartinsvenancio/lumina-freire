@@ -94,34 +94,6 @@ export default function Login() {
     setLoading(false)
   }
 
-  // Login rápido via Gov.br (Aluno)
-  const handleGovLogin = async () => {
-    setLoadingGov(true)
-    await new Promise((r) => setTimeout(r, 800))
-
-    const savedProfile = localStorage.getItem('lumina_profile')
-    let userProfile = savedProfile ? JSON.parse(savedProfile) : null
-
-    const user = { id: `user-gov-${Date.now()}`, email: 'aluno@escola.gov.br', role: 'student' }
-    const profile = {
-      id: userProfile?.id || `profile-gov-${Date.now()}`,
-      full_name: userProfile?.full_name || 'Laura Martins',
-      email: 'aluno@escola.gov.br',
-      guardian_email: userProfile?.guardian_email || 'responsavel.laura@email.com',
-      role: 'student',
-      total_points: userProfile?.total_points || 300,
-      current_league: userProfile?.current_league || 'prata',
-      grade_level: userProfile?.grade_level || '8ano',
-      school_name: userProfile?.school_name || 'ETEC José Miguel Soares',
-      city: 'São Paulo',
-      state: 'SP',
-      access_type: 'gov',
-    }
-    login(user, profile)
-    navigate('/trilha')
-    setLoadingGov(false)
-  }
-
   // Login direto como Responsável de Teste
   const handleGuardianQuickLogin = async () => {
     setLoading(true)
@@ -265,33 +237,7 @@ export default function Login() {
             </div>
           )}
 
-          {/* FLUXO DO ALUNO */}
-          {role === 'student' && (
-            <>
-              {/* Botão Oficial Gov.br para Alunos */}
-              <button
-                type="button"
-                onClick={handleGovLogin}
-                disabled={loadingGov}
-                className="w-full py-3.5 px-5 bg-[#1351B4] hover:bg-[#0C326F] text-white font-extrabold rounded-2xl border-2 border-[#29183B] shadow-[3px_3px_0px_#29183B] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all flex items-center justify-center gap-2 text-sm sm:text-base cursor-pointer"
-              >
-                {loadingGov ? (
-                  <Loader className="w-5 h-5 animate-spin" />
-                ) : (
-                  <span>Entrar com gov.br (Rede Pública)</span>
-                )}
-              </button>
-
-              {/* Divisor */}
-              <div className="relative flex py-5 items-center">
-                <div className="flex-grow border-t-2 border-[#29183B]/10"></div>
-                <span className="flex-shrink mx-4 text-xs font-black uppercase text-[#7A7286] tracking-wider">
-                  ou com e-mail
-                </span>
-                <div className="flex-grow border-t-2 border-[#29183B]/10"></div>
-              </div>
-            </>
-          )}
+          
 
           {/* FLUXO DO RESPONSÁVEL: Mensagem de Apoio */}
           {role === 'guardian' && (

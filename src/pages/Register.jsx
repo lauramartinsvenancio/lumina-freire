@@ -215,43 +215,6 @@ export default function Register() {
             </div>
 
             <div className="space-y-4">
-              {/* Opção 1: Gov.br */}
-              <button
-                type="button"
-                onClick={() => {
-                  setAccessMode('gov')
-                  setParams({ access: 'gov' })
-                }}
-                className="w-full text-left bg-white rounded-3xl border-3 border-[#29183B] p-5 sm:p-6 shadow-[5px_5px_0px_#1EBF9A] hover:translate-x-0.5 hover:translate-y-0.5 transition-all group flex flex-col justify-between cursor-pointer"
-              >
-                <div className="flex items-start justify-between gap-3 mb-3">
-                  <div className="flex items-center gap-3 min-w-0">
-                    <div className="w-14 h-11 rounded-2xl bg-white border-2 border-[#29183B] flex items-center justify-center p-1.5 shadow-[2px_2px_0px_#29183B] flex-shrink-0">
-                      <img src="/govbr.png" alt="gov.br" className="w-full h-full object-contain" />
-                    </div>
-                    <div className="min-w-0">
-                      <h2 className="text-base sm:text-lg font-black text-[#29183B] group-hover:text-[#1EBF9A] transition-colors leading-tight">
-                        Acesso Gratuito Gov.br
-                      </h2>
-                      <p className="text-xs font-bold text-[#7A7286] mt-0.5">
-                        Estudantes da rede pública
-                      </p>
-                    </div>
-                  </div>
-                  <span className="bg-[#1EBF9A] text-[#29183B] text-xs font-black px-2.5 py-1 rounded-full border border-[#29183B] flex-shrink-0">
-                    100% Grátis
-                  </span>
-                </div>
-
-                <p className="text-xs text-[#554C62] leading-relaxed mb-3 font-medium">
-                  Acesso com autenticação da rede pública. Requer confirmação do e-mail do responsável.
-                </p>
-
-                <div className="flex items-center justify-between pt-3 border-t border-[#29183B]/10 text-xs font-black text-[#29183B]">
-                  <span>Preencher dados e validar Gov.br</span>
-                  <ArrowRight className="w-4 h-4 text-[#1EBF9A] group-hover:translate-x-1 transition-transform" />
-                </div>
-              </button>
 
               {/* Opção 2: Assinatura Paga */}
               <button
@@ -277,7 +240,7 @@ export default function Register() {
                     </div>
                   </div>
                   <span className="bg-[#FAF8F5] text-[#29183B] text-xs font-black px-2.5 py-1 rounded-full border border-[#29183B] flex-shrink-0">
-                    A partir de R$ 19,90
+                    A partir de R$ 39,90
                   </span>
                 </div>
 
@@ -553,7 +516,7 @@ export default function Register() {
             </p>
 
             {/* Seletor de Plano */}
-            <div className="grid grid-cols-2 gap-3 mb-5">
+            <div className="grid grid-cols-1 gap-3 mb-5">
               <div
                 onClick={() => setPlanType('anual')}
                 className={`p-3 rounded-2xl border-2 cursor-pointer transition-all ${
@@ -563,26 +526,9 @@ export default function Register() {
                 }`}
               >
                 <div className="flex items-center justify-between mb-1">
-                  <span className="text-[10px] font-black uppercase">Plano Anual</span>
-                  <span className="text-[9px] font-black bg-[#1EBF9A] text-[#29183B] px-1.5 py-0.2 rounded">
-                    -33%
-                  </span>
+                  <span className="text-[15px] font-black uppercase">Plano Mensal</span>
                 </div>
-                <div className="text-lg font-black">R$ 19,90<span className="text-xs font-normal">/mês</span></div>
-              </div>
-
-              <div
-                onClick={() => setPlanType('mensal')}
-                className={`p-3 rounded-2xl border-2 cursor-pointer transition-all ${
-                  planType === 'mensal'
-                    ? 'border-[#29183B] bg-[#29183B] text-white shadow-[3px_3px_0px_#1EBF9A]'
-                    : 'border-[#29183B]/20 bg-[#FAF8F5] text-[#29183B]'
-                }`}
-              >
-                <div className="flex items-center justify-between mb-1">
-                  <span className="text-[10px] font-black uppercase">Plano Mensal</span>
-                </div>
-                <div className="text-lg font-black">R$ 29,90<span className="text-xs font-normal">/mês</span></div>
+                <div className="text-2xl font-black">R$ 39,90<span className="text-xs font-normal">/mês</span></div>
               </div>
             </div>
 

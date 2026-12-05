@@ -118,7 +118,7 @@ export default function Planos() {
               </div>
 
               <div className="mb-5">
-                <span className="text-4xl font-extrabold text-white">R$ 19,90</span>
+                <span className="text-4xl font-extrabold text-white">R$ 39,90</span>
                 <span className="text-xs sm:text-sm text-white/60 ml-1.5 font-medium">/ mês</span>
               </div>
 
